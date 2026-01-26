@@ -56,6 +56,6 @@ python predict_single.py
 
 📬 Author
 
-👤 Harshit Sharma
+👤 Akash 
 
-📌 Feel free to ⭐ star this repository or connect with me!
+
